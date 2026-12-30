@@ -32,7 +32,6 @@ import {
   CalendarIcon,
   CheckIcon,
   GlobeIcon,
-  AwardIcon,
 } from "lucide-react";
 
 // --- Lazy Load Heavy Components ---
@@ -101,7 +100,6 @@ const features = [
   { icon: ChartIcon, text: "Measurable ROI & Growth Focus" },
   { icon: SecurityIcon, text: "Robust Security & Scalability" },
   { icon: GlobeIcon, text: "Global Delivery Capability" },
-  { icon: AwardIcon, text: "Award-Winning Team" },
 ];
 
 const FLOATING_LABELS = [
