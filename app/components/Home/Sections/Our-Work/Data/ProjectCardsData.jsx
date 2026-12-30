@@ -56,98 +56,10 @@ export const projectsData = {
       link: "https://helix.cyperstudio.in",
       backgroundImage:
         "https://res.cloudinary.com/dgak25skk/image/upload/v1745951802/helix_ihpliu.png",
-      tagline:
-        "Streamlining logistics with a powerful shipping aggregator platform.",
+      tagline: "The software behind your courier business.",
       description:
-        "Helix is an advanced logistics platform designed to optimize end-to-end shipping processes for e-commerce and retail businesses. It integrates real-time shipment tracking, dynamic pricing algorithms, multi-warehouse management, and comprehensive shipping insurance. By connecting with major couriers, Helix ensures seamless operations, cost efficiency, and enhanced customer experiences.",
-      tags: ["Logistics", "Real-Time Tracking", "Courier Management", "SaaS"],
-      basicDetails: {
-        industry: "Logistics & Supply Chain",
-        client: "E-commerce Platforms & Retail Chains",
-        technologyStack: [
-          "React.js",
-          "Node.js",
-          "MongoDB",
-          "AWS",
-          "Google Maps API",
-        ],
-        projectScope:
-          "Design and development of a scalable logistics aggregator with real-time tracking and multi-courier integration.",
-      },
-      challenges: [
-        "Standardizing data from diverse courier APIs with inconsistent formats.",
-        "Ensuring accurate real-time tracking across global shipping networks.",
-        "Balancing dynamic pricing to remain competitive while maintaining profitability.",
-      ],
-      solutions: [
-        "Developed a unified API layer to normalize data from multiple courier services, enabling seamless integration.",
-        "Leveraged Google Maps API with custom algorithms for precise, real-time shipment tracking.",
-        "Implemented an AI-driven pricing engine that analyzes market trends and courier performance for optimal rates.",
-      ],
-      timeline: {
-        duration: "8 months",
-        phases: [
-          { phase: "Discovery & Planning", duration: "1 month" },
-          { phase: "UI/UX Design & Prototyping", duration: "2 months" },
-          { phase: "Development & API Integration", duration: "4 months" },
-          { phase: "Testing & Deployment", duration: "1 month" },
-        ],
-      },
-      testimonial: {
-        clientName: "Rajendra Verma",
-        clientTitle: "CTO, Helix Logistics Solutions",
-        quote:
-          "Helix revolutionized our logistics operations, reducing costs and improving delivery transparency. Cyper Studio’s expertise and proactive approach delivered a robust platform that exceeded our expectations.",
-      },
-    },
-    {
-      id: "blueship",
-      name: "Blueship",
-      link: "https://www.blueship.in",
-      backgroundImage:
-        "https://res.cloudinary.com/dgak25skk/image/upload/v1745951803/blueship_ki3pgd.png",
-      tagline: "Empowering e-commerce with efficient shipping solutions.",
-      description:
-        "Blueship is a cutting-edge shipping aggregator platform designed for e-commerce businesses in India. It offers AI-driven route optimization, real-time tracking, seamless multi-courier integration, and efficient return management. By connecting with major courier services, Blueship ensures fast, reliable, and cost-effective deliveries, enhancing customer satisfaction and operational efficiency.",
-      tags: ["Logistics", "Shipping", "E-commerce", "AI"],
-      basicDetails: {
-        industry: "Logistics & E-commerce",
-        client: "E-commerce Businesses",
-        technologyStack: [
-          "React.js",
-          "Node.js",
-          "PostgreSQL",
-          "Google Maps API",
-          "AWS",
-        ],
-        projectScope:
-          "Development of a scalable shipping aggregator platform with AI-driven route optimization and real-time tracking for e-commerce businesses.",
-      },
-      challenges: [
-        "Integrating with diverse courier APIs for seamless data flow.",
-        "Optimizing delivery routes across India's varied geography.",
-        "Handling high volumes of returns efficiently during peak seasons.",
-      ],
-      solutions: [
-        "Developed a unified API layer to standardize data from multiple courier services, ensuring smooth integration.",
-        "Implemented AI-based route optimization using Google Maps API for efficient and cost-effective deliveries.",
-        "Built an automated return management system with real-time tracking to streamline operations.",
-      ],
-      timeline: {
-        duration: "8 months",
-        phases: [
-          { phase: "Discovery & Planning", duration: "1 month" },
-          { phase: "UI/UX Design", duration: "2 months" },
-          { phase: "Development & API Integration", duration: "4 months" },
-          { phase: "Testing & Deployment", duration: "1 month" },
-        ],
-      },
-      testimonial: {
-        clientName: "Dimple Chahal",
-        clientTitle: "CEO, Blueship Logistics",
-        quote:
-          "Blueship has transformed our logistics with its reliable and optimized delivery solutions. Cyper Studio’s expertise in AI and seamless execution made this platform exceptional.",
-      },
+        "Helix is a logistics operating system built by Cyper Studio. It is the software behind courier shops, agencies and aggregators.",
+      tags: ["Logistics", "Courier Management", "SaaS"],
     },
     {
       id: "kashi-mitra-tours",

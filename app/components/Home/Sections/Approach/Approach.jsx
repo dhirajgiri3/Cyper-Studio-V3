@@ -97,9 +97,8 @@ function Approach() {
             </div>
             <p className="text-md text-[#999] font-light leading-relaxed">
               Got a crazy idea? We'll cannonball into it, crafting digital
-              experiences that'll make jaws drop. Take Helix—we flipped their
-              logistics game with real-time tracking and courier wizardry so
-              slick, it's practically sorcery.
+              experiences that'll make jaws drop. Take Helix, the
+              software we built for courier shops, agencies and aggregators.
             </p>
             <Link href="/#our-work" className="relative font-medium">
               <PrimaryButton

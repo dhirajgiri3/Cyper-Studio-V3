@@ -39,7 +39,8 @@ A product studio: a design + engineering partner that ships full products (SaaS,
 
 ## Evidence on Hand
 
-- Six case studies with named client testimonials, confirmed real and approved for public use: Product Bazaar, Helix, Blueship, Kashi Mitra Tours, Fad Fashion, Teslavolts (`app/components/Home/Sections/Our-Work/Data/ProjectCardsData.jsx`).
+- Four case studies with named client testimonials, confirmed real and approved for public use: Product Bazaar, Kashi Mitra Tours, Fad Fashion, Teslavolts (`app/components/Home/Sections/Our-Work/Data/ProjectCardsData.jsx`).
+- Helix is Cyper Studio's own product. It has a project card but no testimonial.
 - Team/people photos: `public/Assets/Image/Dashboard-Section/`.
 - Absent, never fabricate: additional clients, metrics or outcomes beyond what the case studies state, awards, press, certifications.
 
